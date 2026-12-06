@@ -1,0 +1,8 @@
+{
+	"@metadata": {
+		"authors": [
+			"Luka Simić"
+		]
+	},
+	"prettyurls-desc": "Uses article paths for local URLs with query arguments."
+}

@@ -1,0 +1,33 @@
+{
+	"name": "PrettyURLs",
+	"author": [
+		"[https://kocka.tech/ Luka Simić]"
+	],
+	"url": "https://undertale.wiki/",
+	"descriptionmsg": "prettyurls-desc",
+	"license-name": "MIT",
+	"type": "other",
+	"requires": {
+		"MediaWiki": ">= 1.44.0"
+	},
+	"AutoloadNamespaces": {
+		"MediaWiki\\Extension\\PrettyURLs\\": "includes/"
+	},
+	"Hooks": {
+		"GetLocalURL": "main"
+	},
+	"HookHandlers": {
+		"main": {
+			"class": "MediaWiki\\Extension\\PrettyURLs\\Hooks",
+			"services": [
+				"MainConfig"
+			]
+		}
+	},
+	"MessagesDirs": {
+		"PrettyURLs": [
+			"i18n"
+		]
+	},
+	"manifest_version": 2
+}
